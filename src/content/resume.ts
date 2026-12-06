@@ -63,6 +63,8 @@ export type TimelineItem = {
   details?: string[];
 };
 
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
 export const resume = {
   name: "Emandi Chharan",
   shortName: "Chharan",
@@ -77,9 +79,9 @@ export const resume = {
   githubLabel: "github.com/cherry0143",
   linkedin: "https://www.linkedin.com/in/emandi-chharan-6a7a973a7",
   linkedinLabel: "linkedin.com/in/emandi-chharan",
-  resumePath: "/resume/emandi-chharan-resume.pdf",
+  resumePath: `${basePath}/resume/emandi-chharan-resume.pdf`,
   resumeFileName: "Emandi-Chharan-Resume.pdf",
-  siteUrl: "https://emandichharan.vercel.app",
+  siteUrl: "https://cherry0143.github.io/my-portfolio",
   summary:
     "B.Tech Computer Science student building applied machine learning and Generative AI systems. Built a credit risk and anomaly detection pipeline that catches 52 of 54 suspicious accounts (96.3% recall, 0.999 ROC-AUC) at a 0.6% false-positive rate, and a RAG question-answering system (LangChain, ChromaDB, Groq API) that reaches 88% answer accuracy at 1.8s average latency.",
   summaryShort:

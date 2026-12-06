@@ -6,6 +6,7 @@ import "@fontsource-variable/plus-jakarta-sans";
 import "./globals.css";
 import { resume } from "@/content/resume";
 
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? resume.siteUrl;
 
 export const metadata: Metadata = {
@@ -48,7 +49,7 @@ export const metadata: Metadata = {
       "Applied machine learning and Generative AI systems. Explore an interactive 3D portfolio built around two end-to-end projects.",
     images: [
       {
-        url: "/opengraph-image.png",
+        url: `${basePath}/opengraph-image.png`,
         width: 1200,
         height: 630,
         alt: "Emandi Chharan — AI/ML Engineer portfolio",
@@ -60,13 +61,13 @@ export const metadata: Metadata = {
     title: "Emandi Chharan — AI/ML Engineer",
     description:
       "Applied machine learning and Generative AI systems, told through an interactive 3D AI energy core.",
-    images: ["/opengraph-image.png"],
+    images: [`${basePath}/opengraph-image.png`],
   },
   icons: {
-    icon: [{ url: "/icon.svg", type: "image/svg+xml" }],
-    apple: [{ url: "/apple-icon.png", sizes: "180x180", type: "image/png" }],
+    icon: [{ url: `${basePath}/icon.svg`, type: "image/svg+xml" }],
+    apple: [{ url: `${basePath}/apple-icon.png`, sizes: "180x180", type: "image/png" }],
   },
-  manifest: "/manifest.webmanifest",
+  manifest: `${basePath}/manifest.webmanifest`,
   robots: {
     index: true,
     follow: true,
